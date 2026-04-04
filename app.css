@@ -4,15 +4,15 @@
     --hue-correct:145;
 }
 body{
-    --hue:var(--hue-neutral);
-    padding:0;
-    margin:0;
-    display:flex;
-    width:100vw;
-    height:100vw;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: hsl(200, 100%, 20%);
+}
+main{
+    display: flex;
     justify-content: center;
     align-items: center;
-    background: hsl(var(--hue), 100%, 20%);
+    height: 50vh;
 }
 body.correct{
     --hue:var(--hue-correct);
@@ -72,4 +72,45 @@ body.wrong{
     --hue: var(--hue-wrong);
     background-color: hsl(var(--hue), 100%, 50%);
     border-color: hsl(var(--hue), 100%, 30%);
+}
+h1{
+    text-align: center;
+    justify-content: center;
+}
+footer {
+    width: 100%;
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    bottom: 0;
+}
+header{
+    width: 100%;
+    background: black;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a{
+    margin: 10px;
+    color: cyan;
+    text-decoration: none;
+}
+
+#leaderboard-list {
+    list-style: none;
+    padding: 0;
+    text-align: center;
+}
+
+#leaderboard-list li {
+    background: white;
+    margin: 10px auto;
+    padding: 10px;
+    width: 200px;
+    border-radius: 8px;
+    font-weight: bold;
 }
